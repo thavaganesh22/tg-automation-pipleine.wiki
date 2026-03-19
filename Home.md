@@ -1,6 +1,6 @@
 Welcome to the tg-automation-pipleine wiki!
 
-*   [Regression baseline new-feature tests](Regression baseline & new-feature tests)
+*   [Regression baseline new-feature tests](Regression-baseline-and-new-feature-tests)
 *   [Auto-heal](Auto Heal)
 *   [Generated test files](Generated test files)
 *   [Coverage audit](Coverage audit)
