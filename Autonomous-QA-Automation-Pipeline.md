@@ -1,1 +1,0 @@
-More Details about the agentic set up
