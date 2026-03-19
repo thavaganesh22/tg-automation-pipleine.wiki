@@ -6,7 +6,7 @@ Welcome to the tg-automation-pipleine wiki!
 *   [Coverage audit](Coverage-audit)
 *   [Kibana dashboards](Kibana-dashboards)
 *   [MCP server](MCP-server)
-*   [CI/CD](CI-/-CD)
+*   [CI/CD](CI-CD)
 *   [Environment variables](Environment-variables)
 *   [Project structure](Project-structure)
 *   [Inter-agent data flow](Inter-agent-data-flow)
