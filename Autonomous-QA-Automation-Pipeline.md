@@ -1,1 +1,1 @@
-More Details about the agentic set uu
+More Details about the agentic set up
